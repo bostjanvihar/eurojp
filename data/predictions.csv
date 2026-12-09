@@ -245,9 +245,15 @@ made_after_draw,method,pool,numbers,target_date,hits
 2026-12-01,maintain,euro,3 5,2026-12-04,1
 2026-12-01,trend,main,5 7 17 25 35,2026-12-04,0
 2026-12-01,trend,euro,1 5,2026-12-04,2
-2026-12-04,equalize,main,27 28 36 48 50,,
-2026-12-04,maintain,main,17 20 21 34 35,,
-2026-12-04,equalize,euro,8 11,,
-2026-12-04,maintain,euro,3 5,,
-2026-12-04,trend,main,5 7 23 25 35,,
-2026-12-04,trend,euro,1 5,,
+2026-12-04,equalize,main,27 28 36 48 50,2026-12-08,0
+2026-12-04,maintain,main,17 20 21 34 35,2026-12-08,1
+2026-12-04,equalize,euro,8 11,2026-12-08,1
+2026-12-04,maintain,euro,3 5,2026-12-08,0
+2026-12-04,trend,main,5 7 23 25 35,2026-12-08,0
+2026-12-04,trend,euro,1 5,2026-12-08,0
+2026-12-08,equalize,main,27 28 36 48 50,,
+2026-12-08,maintain,main,17 20 21 34 35,,
+2026-12-08,equalize,euro,2 11,,
+2026-12-08,maintain,euro,3 5,,
+2026-12-08,trend,main,5 17 23 25 35,,
+2026-12-08,trend,euro,1 5,,
